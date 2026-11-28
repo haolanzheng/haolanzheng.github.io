@@ -57,4 +57,21 @@ sections:
       columns: '2'
       view: card
 
+  - block: markdown
+    id: previous-research
+    content:
+      title: Previous Research Experience
+      text: |-
+        ### Gravitational Radiation from Hierarchical Triple Black Hole Systems
+        *Peking University · Aug. 2022–June 2023 · Advisor: Prof. Xian Chen*
+
+        Computed gravitational waveforms for a stellar-mass binary orbiting a supermassive black hole and studied modulation from Doppler shifts, gravitational lensing, and relativistic beaming.
+
+        ### Perturbative Modeling of Test Particle–Neutron Star Systems
+        *University of Guelph · May 2021–June 2022 · Advisor: Prof. Huan Yang*
+
+        Derived metric perturbation equations and computed gravitational waveforms and energy fluxes to study the effects of neutron star deformation.
+    design:
+      columns: '1'
+
 ---
