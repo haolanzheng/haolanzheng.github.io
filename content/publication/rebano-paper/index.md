@@ -1,5 +1,5 @@
 ---
-title: "Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance"
+title: "ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance"
 authors:
 - "Haolan Zheng"
 - "Yanlai Chen"
@@ -28,7 +28,7 @@ abstract: |
   We propose a novel label-free operator learning algorithm, the Reduced Basis Neural Operator (ReBaNO), to solve a group of PDEs with multiple distinct inputs. Inspired by the Reduced Basis Method and the recently introduced Generative Pre-Trained Physics-Informed Neural Networks, ReBaNO relies on a mathematically rigorous greedy algorithm to build its network structure offline adaptively from the ground up. Knowledge distillation via task-specific activation function allows ReBaNO to have a compact architecture requiring low computational cost online while embedding physics. In comparison to state-of-the-art operator learning algorithms such as PCA-Net, DeepONet, FNO, and CNO, numerical results demonstrate that ReBaNO significantly outperforms them in terms of eliminating/shrinking the generalization gap for both in- and out-of-distribution tests and achieving strict discretization invariance.
 
 # Summary. An optional shortened abstract.
-summary: A label-free, physics-informed neural operator that mitigates out-of-distribution generalization gaps and achieves discretization invariance.
+summary: A label-free, reduced basis-driven neural operator that mitigates out-of-distribution generalization gaps and achieves discretization invariance.
 
 # Custom links (optional).
 links:
@@ -59,11 +59,14 @@ slides: ""
 
 ### Citation
 ```bibtex
-@inproceedings{Zheng2025ReBaNORB,
+@misc{zheng2025rebano,
   title={ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance},
-  author={Haolan Zheng and Yanlai Chen and Jiequn Han and Yue Yu},
+  author={Zheng, Haolan and Chen, Yanlai and Han, Jiequn and Yu, Yue},
   year={2025},
-  url={https://api.semanticscholar.org/CorpusID:281252233}
+  eprint={2509.09611},
+  archivePrefix={arXiv},
+  doi={10.48550/arXiv.2509.09611},
+  url={https://arxiv.org/abs/2509.09611}
 }
 
 ```

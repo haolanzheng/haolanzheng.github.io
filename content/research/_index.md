@@ -14,9 +14,9 @@ sections:
     content:
       title: Research Interests
       text: |
-        - **Scientific Machine Learning (SciML)**: Operator Learning and fast PDE solvers via deep learning models
-        - **Deep Learning**
-        - **Numerical PDEs**
+        - **Scientific Machine Learning**: Physics-informed operator learning
+        - **Model Order Reduction**: Reduced basis methods and low-dimensional approximation
+        - **Numerical PDEs**: Numerical methods for partial differential equations
     design:
       columns: '1'
       view: compact

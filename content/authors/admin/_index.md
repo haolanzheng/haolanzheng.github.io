@@ -41,7 +41,7 @@ profiles:
 
 interests:
   - Scientific Machine Learning
-  - Deep Learning
+  - Model Order Reduction
   - Numerical PDEs
 
 education:
@@ -54,4 +54,4 @@ education:
 
 ## About Me
 
-I am currently a Ph.D. student at Department of Mathematics, UMass Dartmouth. My advisor is Prof. Yanlai Chen. I received my B.S. degree in Physics at University of Science and Technology of China (USTC) in 2022. My research focuses on applied mathematics, particularly the intersection of scientific computing and machine learning.
+I am a Ph.D. student in the Department of Mathematics at the University of Massachusetts Dartmouth, advised by Prof. Yanlai Chen. I received my B.S. in Physics from the University of Science and Technology of China (USTC) in 2022. My research interests include scientific machine learning, model order reduction, and numerical methods for PDEs.

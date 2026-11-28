@@ -35,7 +35,7 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        My research interest lies in scientific machine learning and numerical analysis, particularly in the applications of deep learning models to solving Partial Differential Equations (PDEs). My recent work is centered around operator learning and reduced basis method, aiming to develop a reduced basis-driven operator learning algorithm.
+        My research focuses on scientific machine learning, numerical analysis, and model order reduction for partial differential equations (PDEs). I develop reduced basis-driven, physics-informed methods for operator learning, with an emphasis on out-of-distribution generalization and discretization invariance.
     design:
       columns: '1'
   
