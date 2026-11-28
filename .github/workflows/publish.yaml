@@ -49,6 +49,8 @@ jobs:
       env:
         HUGO_ENVIRONMENT: production
       run: |
+        # Finder metadata is not a Hugo template.
+        find layouts -type f -name '.DS_Store' -delete
         echo "Hugo Cache Dir: $(hugo config | grep cachedir)"
         hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
     - name: Generate Pagefind search index
